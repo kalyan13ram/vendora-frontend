@@ -11,7 +11,7 @@ import axios from "../api/axiosConfig";
 
 import { getRole } from "../utils/auth";
 
-import "../styles/Projects.css";
+import "../styles/projects.css";
 
 export default function Projects() {
 
