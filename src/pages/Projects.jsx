@@ -223,7 +223,7 @@ export default function Projects() {
             >
 
               <img
-                src={`http://localhost:8082/api/projects/image/${p.projectId}`}
+                src={`https://vendora-backend-2-5r0m.onrender.com/api/projects/image/${p.projectId}`}
 
                 className="project-img"
 
